@@ -5,7 +5,7 @@ public class BillingService
     public decimal GetSubtotal(List<CartItem> items)
     {
         decimal subtotal = 0;
-        for (int i = 1; i < items.Count; i++)
+        for (int i = 0; i < items.Count; i++)
         {
             subtotal += items[i].Price * items[i].Quantity;
         }
